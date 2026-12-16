@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Update sponsors 2027 - #159
 - Update sponsoring package PDF
+- Move Marvelous to main sponsors
+
+### Added
+- Add Hikube as main sponsor
+
+### Removed
+- Remove Superhuit from sponsors
 
 ## [2.2.1] - 2026-06-15
 ### Fixed
